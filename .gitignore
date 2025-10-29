@@ -1,0 +1,51 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Arquivos de build
+dist/
+build/
+coverage/
+
+# Arquivos de teste e desenvolvimento
+test-db.js
+*.test.js
+coverage/
+.nyc_output/
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Banco de dados
+*.sqlite
+*.sqlite3
+*.db
+
+# Outros
+.tmp/
+.temp/
+.cache/
